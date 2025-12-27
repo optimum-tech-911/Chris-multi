@@ -1,0 +1,8 @@
+
+{
+  "name": "Multi Travaux By Chris",
+  "description": "Professional interior and exterior renovation services in Vendargues, France. Experts in landscaping, paving, masonry, and interior finishing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
